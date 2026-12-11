@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>گالری تصاویر</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main class="panel wide">
+  <div class="top"><span class="dot"></span> PRIVATE GALLERY <a class="logout" href="/logout">خروج</a></div>
+  <h1>گالری تصاویر</h1>
+  {% with messages = get_flashed_messages() %}{% for message in messages %}<p class="notice">{{ message }}</p>{% endfor %}{% endwith %}
+  {% if photos %}
+    <div class="gallery">
+    {% for photo in photos %}
+      <article class="photo">
+        <a href="{{ photo.url }}" target="_blank" rel="noopener"><img src="{{ photo.url }}" alt="تصویر ذخیره‌شده" loading="lazy"></a>
+        <p>{{ photo.name }}</p>
+        <form method="post" action="{{ url_for('delete_photo', object_name=photo.name) }}" onsubmit="return confirm('این عکس حذف شود؟')">
+          <button class="danger" type="submit">حذف عکس</button>
+        </form>
+      </article>
+    {% endfor %}
+    </div>
+  {% else %}
+    <p class="muted">هنوز عکسی ذخیره نشده است.</p>
+  {% endif %}
+</main></body></html>

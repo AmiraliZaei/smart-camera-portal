@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Smart Camera Portal</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main class="panel">
+  <header class="brand">
+    <img class="flag" src="/static/flag.png" alt="Lion and Sun flag">
+    <div class="brand-name">SMART CAMERA PORTAL</div>
+  </header>
+
+  <section class="consent-section">
+    <h1>Camera Access &amp; Photo Submission</h1>
+    <p class="intro">Please read the information below before using this website.</p>
+    <div class="terms">
+      <h2>How this website works</h2>
+      <p>After you accept, your browser will ask for permission to access your camera.</p>
+      <p>Your camera will start only after you grant permission. You can preview the camera before taking a photo.</p>
+      <p>A photo is captured and uploaded only when you press the <strong>Capture &amp; Send Photo</strong> button.</p>
+      <p>Do not photograph or upload anyone without their clear permission. Your photo will be stored in a private gallery managed by the site administrator.</p>
+    </div>
+
+    <label class="accept-row">
+      <input id="acceptTerms" type="checkbox">
+      <span>همه چیز را می‌پذیرم</span>
+    </label>
+
+    <button id="enableCameraBtn" disabled>Accept &amp; Enable Camera</button>
+
+    <div class="camera-frame">
+      <video id="video" autoplay playsinline muted hidden></video>
+      <div id="placeholder" class="placeholder">Camera preview will appear here after permission is granted.</div>
+    </div>
+
+    <button id="captureSendBtn" hidden disabled>Capture &amp; Send Photo</button>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </section>
+
+  <footer>King Reza Pahlavi</footer>
+</main>
+<script src="/static/camera.js"></script>
+</body>
+</html>

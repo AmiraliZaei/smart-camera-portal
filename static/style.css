@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{color-scheme:dark;font-family:Inter,Arial,sans-serif;background:#080e18;color:#edf3ff}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at 50% 0,#1d3554 0,transparent 42%),#080e18}
+.panel{width:min(100%,560px);background:#111b2b;border:1px solid #2b3c55;border-radius:24px;padding:26px;box-shadow:0 24px 80px #0008}
+.brand{display:flex;flex-direction:column;align-items:center;gap:16px;padding-bottom:20px;border-bottom:1px solid #293950}
+.flag{display:block;width:100%;max-width:510px;height:auto;aspect-ratio:1536 / 878;object-fit:cover;border-radius:10px;border:1px solid #56647a}
+.brand-name{font-size:13px;font-weight:800;letter-spacing:2.5px;color:#b9c9df;text-align:center}
+h1{font-size:28px;line-height:1.2;margin:24px 0 10px}
+.intro{color:#aebdd1;line-height:1.7;font-size:14px}
+.terms{background:#0b1422;border:1px solid #2b3c55;border-radius:14px;padding:16px;margin:18px 0;color:#bdcadd;font-size:14px;line-height:1.75}
+.terms h2{font-size:15px;color:#f0f5ff;margin:0 0 8px}
+.terms p{margin:8px 0}
+.accept-row{display:flex;align-items:center;gap:10px;margin:18px 0;color:#e5edfa;font-size:15px;line-height:1.5;font-family:Vazirmatn,Arial,sans-serif}
+.accept-row input{width:18px;height:18px;accent-color:#d6aa35;flex:0 0 auto}
+button{width:100%;border:0;border-radius:12px;padding:14px 16px;background:#d5a52e;color:#17130a;font:700 15px Inter,Arial,sans-serif;cursor:pointer;margin-top:10px}
+button:disabled{opacity:.4;cursor:not-allowed}
+.consent-section{display:block}
+.camera-frame{margin:20px 0;background:#070c14;border:1px solid #34445c;border-radius:16px;overflow:hidden;min-height:230px;display:grid;place-items:center}
+video{width:100%;max-height:430px;object-fit:contain;display:block}
+.placeholder{padding:60px 20px;text-align:center;color:#8394ad;font-size:14px}
+.status{min-height:24px;color:#83dfb4;font-size:13px;line-height:1.7}
+.status.error{color:#ff9999}
+footer{text-align:center;border-top:1px solid #293950;margin-top:26px;padding-top:18px;color:#d9b85e;font-size:13px;font-weight:700;letter-spacing:1px}
+@media(max-width:480px){.panel{padding:19px}h1{font-size:24px}.flag{width:100%;max-width:none}}

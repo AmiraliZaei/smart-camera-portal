@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ورود مدیریت</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main class="panel narrow">
+  <div class="top"><span class="dot"></span> ADMIN ACCESS</div>
+  <h1>ورود به پنل مدیریت</h1>
+  {% with messages = get_flashed_messages() %}{% for message in messages %}<p class="notice">{{ message }}</p>{% endfor %}{% endwith %}
+  <form method="post">
+    <label for="password">رمز عبور</label>
+    <input id="password" name="password" type="password" required autocomplete="current-password">
+    <button type="submit">ورود</button>
+  </form>
+  <a class="admin-link" href="/">بازگشت</a>
+</main></body></html>
